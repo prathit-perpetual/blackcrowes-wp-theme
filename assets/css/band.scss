@@ -1,0 +1,47 @@
+.site-band {
+	margin: 0 auto;
+	max-width: 850px;
+	padding-bottom: 120px;
+
+	h1 {
+		padding: 74px 0 29px 0;
+		text-align: center;
+		text-transform: uppercase;
+	}
+
+	.content__text {
+		background-image: url('assets/img/TBC_CROWS_bw1-b.png');
+		background-repeat: no-repeat;
+		background-position: top;
+		background-size: contain;
+	}
+}
+
+.band__members {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+
+.band__member {
+	height: auto;
+	padding: 20px;
+	max-width: 300px;
+
+	p { text-align: center; }
+}
+
+@media only screen and (max-width: $mobile-break) {
+	.site-band {
+		p {
+			margin: 0 20px;
+		}
+	}
+	.art__header h4 {
+	    padding: 14px 0 11px 0!important;
+	}	
+	.art__header h1 {
+	    margin-bottom: 13px!important;
+	}	
+}

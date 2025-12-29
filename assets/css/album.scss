@@ -1,0 +1,257 @@
+.archive-studio, .archive-live, .archive-dvds{
+	background-image: url("assets/img/bg-blck-crows.jpg");
+	color: black;	
+}
+.archive__header {
+	h1 {
+		text-align: center;
+		text-transform: uppercase;
+		margin-bottom: 120px;
+	}
+
+	h4 {
+		padding: 50px 0;
+	}
+}
+
+.album__tiles {
+	align-items: flex-end;
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: space-around;
+	align-items: flex-start;
+}
+
+.album__tile {
+	display: flex;
+	flex-direction: column;
+	margin: 18px 20px;
+	width: 400px;
+	padding-bottom: 0px;
+
+	img {
+		width: 100%;
+	}
+}
+
+.album__tile__title h4 {
+	min-height: 30px;
+	padding-top: 9px;
+	font-size: 18px;
+    font-family: "futura", serif;
+    text-transform: none;
+    font-weight: 700;
+    letter-spacing: 0.04em;	
+}
+
+.album {
+	max-width: 1080px;
+	margin: 0 auto;
+}
+
+.album h4 {
+	margin: 80px 0;
+}
+
+.album__header {
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: space-around;
+
+	a {
+		height: 36px;
+		width: 68px;
+	}
+
+	h1 {
+		font-family: "futura", serif;
+		margin: 0 0 100px 0;
+		text-align: center;
+		text-transform: uppercase;
+		max-width: 85%;
+		font-size: 50px;
+		line-height: 1.3em;
+	}
+}
+
+.album__title__mobile {
+	display: none;
+}
+
+.album__body {
+	display: flex;
+	margin: 0 auto;
+	margin-bottom: 135px;
+	width: 84%;
+}
+
+.album__info {
+	max-width: 50%;
+	min-width: 50%;
+}
+
+.album__thumbnail {
+	text-align: center;
+}
+
+.album__thumbnail img {
+	height: auto;
+	width: 100%;
+	max-width: 600px;
+}
+
+.album__details {
+	font-size: 14px;
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+.album__link__wrapper {
+	text-align: center;
+}
+
+.album__link:hover{
+	text-decoration: none;
+}
+
+.album__tracks {
+	display: flex;
+	flex-direction: column;
+	margin-left: 50px;
+	width: 100%;
+}
+
+.album__track {
+	width: 100%;
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: space-between;
+	margin-bottom: 10px;
+}
+
+.album__track__left {
+	display: flex;
+	flex-flow: row nowrap;
+}
+
+.album__track__play {
+	cursor: pointer;
+	width: 36px;
+}
+
+.album__track__lyrics__button {
+	padding: 5px 11px;
+	user-select: none;
+}
+
+.album__track__lyrics {
+	height: 0px;
+	position: relative;
+	overflow: hidden;
+	text-align: center;
+
+	transition: $transition-speed all;
+
+	pre {
+		padding-bottom: 40px;
+		position: absolute;
+	}
+
+}
+
+.album__videos {
+	background: $color-black;
+	color: $color-orange;
+
+	h4 { padding: 100px 0 80px; }
+}
+
+.album__videos__wrapper {
+	overflow-x: scroll;
+	white-space: nowrap;
+	max-width: 100vw;
+}
+
+.album__video {
+	display: inline-block;
+	margin: 0 10px;
+	width: 400px;
+
+	&:first-child {
+		margin-left: 0;
+	}
+}
+
+.album__title {
+	font-weight: 600;
+	text-align: center;
+}
+
+.single-dvd {
+	.album__info {
+		margin: 0 auto;
+	}
+
+	.album__details {
+		display: none;
+	}
+
+	.album__tracks {
+		display: none;
+	}
+
+	.album__link__wrapper {
+		margin-top: 40px;
+	}
+}
+
+@media only screen and (max-width: $mobile-break) {
+	.album__header {
+		display: none;
+	}
+
+	.album h4 {
+		margin: 40px 0;
+	}
+
+	.album__title__mobile {
+		display: block;
+	}
+
+	.album__body {
+		flex-direction: column;
+	}
+
+	.album__info {
+		max-width: 100%;
+		min-width: 100%;
+		padding-bottom: 40px;
+	}
+
+	.album__tracks {
+		margin-left: 0;
+	}
+	.album__tile__title h4{
+		padding-top: 6px;
+		line-height: 1.3em;
+	}
+	.album__tile{
+		margin: 9.5px 20px;
+	}
+}
+
+@media only screen and (max-width: $width-small) {
+	.album__track__lyrics {
+		pre {
+			font-size: 16px;
+		}
+	}
+}
+
+@media only screen and (max-width: 320px) {
+	.album__track__lyrics {
+		pre {
+			font-size: 12px;
+		}
+	}
+}

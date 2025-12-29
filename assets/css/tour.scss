@@ -1,0 +1,149 @@
+.tour {
+	background: white;
+	height: 100%;
+	padding-top: 40px;
+	padding-bottom: 40px;
+	width: 100%;
+
+	.tour__header {
+		margin: 0 auto;
+		max-width: 850px;
+		text-align: center;
+
+		h1 { padding-bottom: 74px; }
+
+		img { height: auto; padding-bottom: 30px; }
+
+		&.boaf p {
+			line-height: 32px;
+			padding: 30px 0;
+			text-align: left;
+		}
+	}
+
+	.tour__header__tickets {
+		background-image: url("assets/img/tickets-bkg-black.svg");
+		background-repeat: no-repeat;
+		background-size: contain;
+		background-position: center;
+		height: 60px;
+		margin: 0 auto;
+		padding: 10px 0;
+		width: 60%;
+
+		p {
+			font-family: "futura", serif;
+			font-size: 13px;
+			text-align: center;
+		}
+	}
+
+	.tour_events.boaf {
+		padding-top: 30px;
+	}
+
+	.tour__event {
+		border-bottom: 2px dotted $color-black;
+		color: $color-black;
+		display: flex;
+		justify-content: space-between;
+		padding: 35px 0;
+		width: 80%;
+		margin: 0 auto;
+
+		&:last-child {
+			border-bottom: 0;
+		}
+	}
+
+	.tour__info {
+		display: inline;
+		width: 100%;
+		letter-spacing: 0.04em;
+		font-weight: bold;
+		
+		span {
+			display: inline-block;
+			vertical-align: text-top;
+			width: 120px;
+		}
+	}
+
+	span.tour__city {
+		/*margin: 0 20px;*/
+		width: 200px;
+	}
+
+	span.tour__venue {
+		/*white-space: nowrap;*/
+		width: 200px;
+		width: calc(100% - 360px);
+		letter-spacing:.04em;
+	}
+
+	.tour__tickets {
+		display: inline;
+		white-space: nowrap;
+		a:first-child{
+			margin-right: 35px;
+		}
+		.button{
+			padding: 15px 20px 14px 20px;
+			font-size: 16px;
+			letter-spacing: 0.04em;
+			font-weight: bold;
+			width: 100%;
+		}
+	}
+}
+
+@media only screen and (max-width: 950px) {
+	.tour__info span.tour__venue {
+		width: 100%;
+	}
+}
+
+@media only screen and (max-width: $mobile-break) {
+	.tour {
+		.tour__header {
+			width: 80%;
+		}
+		.tour__header__tickets {
+			width: 100%;
+		}
+		.tour__event {
+			flex-direction: column;
+		}
+		.tour__tickets{
+			margin-top: 10px;
+		}
+		.tour__tickets a {
+			display: block;
+			text-align: center;
+			width: 100%;
+			&:first-child {
+				margin-bottom: 20px;
+			}
+		}
+		.tour__info {
+			max-width: 100%;
+
+			span {
+				display: block;
+				width: auto;
+
+				&.tour__city {
+					margin: 0;
+				}
+
+				&.tour__venue {
+					width: 100%;
+				}
+			}
+		}
+
+		.tour__city {
+			margin: 0;
+		}
+	}
+}

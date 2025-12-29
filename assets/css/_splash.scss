@@ -1,0 +1,25 @@
+.header-splash{
+    background-image: url(../images/bg.jpg);
+}
+.wrap-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+.top-btb{
+    background-color: black;
+    color: yellow;
+    border-radius: 500px;
+}
+.wrap-btb{
+    text-align: center;
+}
+.wrap-btb a{
+    display: inline-block;
+    border-radius: 500px;
+    padding: 10px;
+    border: 2px solid black;
+    color: black;
+}

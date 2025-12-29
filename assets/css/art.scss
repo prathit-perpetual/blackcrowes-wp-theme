@@ -1,0 +1,35 @@
+.archive-art {
+	background-image: url("assets/img/bg-blck-crows.jpg");
+	color: black;
+}
+
+.art__header {
+	h1 {
+		text-align: center;
+		text-transform: uppercase;
+		margin-bottom: 32px;
+	}
+
+	h4 {
+		padding: 44px 0 33px 0;
+	}
+}
+
+.art__tiles {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: space-around;
+	align-items: flex-start;
+}
+
+
+.art__tile {
+	cursor: pointer;
+	width: 400px;
+	margin: 20px;
+	padding-bottom: 70px;
+
+	img {
+		width: 100%;
+	}
+}
